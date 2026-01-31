@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pakistan Air Quality Level Prediction (ML)
 
 Machine learning project to **predict daily AQI category** for Pakistani cities using historical air quality and weather data. The goal is to forecast pollution levels a few days ahead so authorities can issue early warnings.
@@ -126,3 +127,6 @@ streamlit run app.py
 - **Visual forecast**: Streamlit table and per-city forecast section.
 - **City-wise risk**: “All cities — next day” table sorted by predicted AQI.
 - **Explainability**: Random Forest feature importances could be added in `train.py` (e.g. `model.feature_importances_`).
+=======
+# ml-hackathon
+>>>>>>> 4a8dff169351921bb47d8288230b49c56f476dfc
